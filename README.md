@@ -35,32 +35,15 @@
   <img src="https://img.shields.io/badge/GNOME-4A86CF?style=flat-square&logo=gnome&logoColor=white" alt="GNOME">
 </p>
 
-### 📂 Featured projects
+### 📂 Featured project
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>❄️ <a href="https://github.com/ivXrs/nixos-dotfiles">nixos-dotfiles</a></h4>
-      My personal NixOS configuration as a <b>flake</b>.
-      <ul>
-        <li>Modular design: one module per program, grouped into suites</li>
-        <li><b>home-manager</b> integrated, so a single rebuild applies system + user config</li>
-        <li>Reproducible disk layout with <b>disko</b> and an install script from the live ISO</li>
-        <li>Multiple hosts: main laptop (Intel + NVIDIA hybrid) and a test VM</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🏠 <a href="https://github.com/ivXrs/homelab">homelab</a></h4>
-      Documentation of my home server, used as a sysadmin learning lab.
-      <ul>
-        <li><b>Proxmox VE</b> on a mini PC (Ryzen 5 7430U, 16 GB RAM)</li>
-        <li>Remote access over <b>Tailscale</b> (WireGuard)</li>
-        <li>Network-wide ad blocking with <b>Pi-hole</b></li>
-        <li>Reverse proxy + SSL with <b>Nginx Proxy Manager</b>, passwords on <b>Vaultwarden</b></li>
-      </ul>
-    </td>
-  </tr>
-</table>
+#### 🏠 [homelab](https://github.com/ivXrs/homelab)
+Documentation of my home server, used as a sysadmin learning lab.
+
+- **Proxmox VE** on a mini PC (Ryzen 5 7430U, 16 GB RAM)
+- Remote access over **Tailscale** (WireGuard)
+- Network-wide ad blocking with **Pi-hole**
+- Reverse proxy + SSL with **Nginx Proxy Manager**, passwords on **Vaultwarden**
 
 ### 📫 Get in touch
 
