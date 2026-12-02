@@ -62,17 +62,6 @@
   </tr>
 </table>
 
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ivXrs&show_icons=true&hide_border=true&theme=transparent&count_private=true" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ivXrs&layout=compact&hide_border=true&theme=transparent" alt="Top languages">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ivXrs&hide_border=true&theme=github-compact&area=true" alt="Contribution graph" width="90%">
-</p>
-
 ### 📫 Get in touch
 
 I'm currently looking for internship opportunities in **systems administration / infrastructure**.
